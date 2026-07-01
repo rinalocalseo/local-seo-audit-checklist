@@ -83,7 +83,7 @@ A complete, actionable checklist to audit and improve any local business's Googl
 | On-Page SEO | 3 |
 | Technical SEO | 7 |
 | Content | 2 |
-| **Total** | **/60** |
+| **Total** | 27 **/60** |
 
 
 ### 💼 Need a Professional Local SEO Audit?
