@@ -77,12 +77,12 @@ A complete, actionable checklist to audit and improve any local business's Googl
 
 | Category | Score (out of 10) |
 |---|---|
-| GBP Optimization | |
-| Reviews | |
-| Citations | |
-| On-Page SEO | |
-| Technical SEO | |
-| Content | |
+| GBP Optimization | 6 |
+| Reviews | 4 |
+| Citations | 5 |
+| On-Page SEO | 3 |
+| Technical SEO | 7 |
+| Content | 2 |
 | **Total** | **/60** |
 
 
